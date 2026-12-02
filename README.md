@@ -41,3 +41,5 @@ Cibles de démonstration : https://restful-booker.herokuapp.com (API) et https:/
 Le workflow `.github/workflows/playwright.yml` s'exécute à chaque push, sur toutes les branches. Il peut aussi être lancé manuellement depuis l'onglet Actions avec **Run workflow**.
 
 Le job installe Node.js 22, les dépendances avec `npm ci`, puis Chromium et ses dépendances système avant de lancer `npm test`. Les rapports Playwright et les résultats de test sont conservés comme artefacts pendant 7 jours, y compris si un test échoue.
+
+Pour consulter une exécution, ouvrez l'onglet **Actions** du dépôt puis sélectionnez **Playwright tests**. Ouvrez une exécution pour voir les étapes du job et téléchargez l'artefact `playwright-reports` pour examiner les captures d'écran et les traces. Pour relancer les tests sans nouveau push, sélectionnez **Run workflow** et la branche souhaitée.
