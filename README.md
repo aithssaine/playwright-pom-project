@@ -35,3 +35,9 @@ tests/
 4. Un test peut aussi produire une donnée pour le suivant (`bookingId`) grâce à `mode: 'serial'`.
 
 Cibles de démonstration : https://restful-booker.herokuapp.com (API) et https://www.saucedemo.com (UI).
+
+## GitHub Actions
+
+Le workflow `.github/workflows/playwright.yml` s'exécute à chaque push, sur toutes les branches. Il peut aussi être lancé manuellement depuis l'onglet Actions avec **Run workflow**.
+
+Le job installe Node.js 22, les dépendances avec `npm ci`, puis Chromium et ses dépendances système avant de lancer `npm test`. Les rapports Playwright et les résultats de test sont conservés comme artefacts pendant 7 jours, y compris si un test échoue.
