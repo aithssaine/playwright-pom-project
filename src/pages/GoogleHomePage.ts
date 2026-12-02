@@ -27,7 +27,7 @@ export class GoogleHomePage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    this.logo = page.getByRole('img', { name: 'Google' });
+    this.logo = page.locator('svg[aria-label="Google"], img[alt="Google"]');
     this.gmailLink = page.getByRole('link', { name: 'Gmail' });
     this.imagesLink = page.getByRole('link', { name: /images|rechercher des images/i });
     this.appsButton = page.getByRole('button', { name: /Google apps|Applications Google/i });
